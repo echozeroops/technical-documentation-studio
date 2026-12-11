@@ -34,7 +34,7 @@ API, integracje, automatyzacja, AI, LLM, MCP i systemy agentowe to obszary domen
 | [Tablica odbiorów](case-studies/tablica-odbiorow.md) | Wewnętrzne symulowane zlecenie. Runbook, skróconą kartę dyżurnego i walidację startu, restartu, negatywu oraz powrotu usługi. |
 | [ARTEX Tutorial PL](case-studies/artex-tutorial-pl.md) | Wcześniejszy publiczny podręcznik operatora i kurs z 24 lekcjami, ćwiczeniami oraz materiałami referencyjnymi. [Publiczne repozytorium ARTEX](https://github.com/echozeroops/artex-tutorial-pl). |
 
-Przykłady opisują zakres dokumentacji i wykonanych prac. Walidacja niezależna L4 oraz gotowość komercyjna pozostają niepotwierdzone. Materiały, do których prowadzą odsyłacze zewnętrzne, zachowują warunki swoich wydań.
+Przykłady opisują zakres dokumentacji i wykonanych prac. Materiały, do których prowadzą odsyłacze zewnętrzne, zachowują warunki swoich wydań.
 
 ## Pochodzenie materiałów i prawa
 
