@@ -1,5 +1,7 @@
 # Technical Documentation Studio
 
+[English](README.en.md)
+
 Technical Documentation Studio przygotowuje polskojęzyczną dokumentację techniczną dla osób, które wdrażają, utrzymują i przejmują systemy. Dokument opisuje warunki wejścia, sposób rozpoznania poprawnego wyniku i czynności po stwierdzeniu rozbieżności. Przy walidacji wynik wiążemy z konkretną wersją, środowiskiem i dowodem.
 
 [Portfolio kompetencji PDF](portfolio/TDS-CAPABILITY-PORTFOLIO-v1.0-PUBLIC.pdf) · [Próbki dokumentacji](samples/README.md)
@@ -25,6 +27,10 @@ API, integracje, automatyzacja, AI, LLM, MCP i systemy agentowe to obszary domen
 2. Uzgadniamy dokumenty, przypadki do wykonania, wyłączenia i kryteria odbioru.
 3. Opracowujemy dokumentację i zapisujemy wyniki w uzgodnionym zakresie. Rozróżniamy redakcję, statyczny przegląd techniczny i wykonanie laboratoryjne.
 4. Przekazujemy dokumenty z dowodami, ograniczeniami i warunkami aktualizacji. Uzgodnione zmiany zakresu podlegają osobnej ocenie.
+
+### Metodyka i normy
+
+Przy projektowaniu, przeglądzie i testowaniu dokumentacji oprogramowania traktujemy normy [ISO/IEC/IEEE 26514:2022](https://www.iso.org/standard/77451.html) i [ISO/IEC/IEEE 26513:2026](https://www.iso.org/standard/89070.html) jako punkty odniesienia. Zakres weryfikacji i dowody uzgadniamy dla każdego projektu.
 
 ## Projekty referencyjne
 
